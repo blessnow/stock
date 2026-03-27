@@ -1,0 +1,31 @@
+2026-03-27 10:37:36.139 | INFO     | backtest:run_backtest:50 - 开始回测, 回测 20 个交易日
+2026-03-27 10:37:36.334 | INFO     | backtest:run_backtest:59 - 获取股票代码列表...
+2026-03-27 10:37:36.339 | INFO     | backtest:run_backtest:80 - 加载 500 只股票 20260227~20260327 日K数据...
+2026-03-27 10:38:30.006 | INFO     | backtest:run_backtest:91 -   加载进度: 100/500 (100 有效)
+2026-03-27 10:39:28.613 | INFO     | backtest:run_backtest:91 -   加载进度: 200/500 (200 有效)
+2026-03-27 10:40:30.777 | INFO     | backtest:run_backtest:91 -   加载进度: 300/500 (300 有效)
+2026-03-27 10:41:26.412 | INFO     | backtest:run_backtest:91 -   加载进度: 400/500 (400 有效)
+2026-03-27 10:42:30.695 | INFO     | backtest:run_backtest:91 -   加载进度: 500/500 (500 有效)
+2026-03-27 10:42:30.746 | INFO     | backtest:run_backtest:95 - 成功加载 500 只股票数据
+2026-03-27 10:46:13.457 | INFO     | backtest:run_backtest:169 - 开始回测 v2, 20 个交易日
+2026-03-27 10:46:13.791 | INFO     | backtest:run_backtest:204 - 加载 800 只股票(SH:400 SZ:400) 20260227~20260327
+2026-03-27 10:47:16.761 | INFO     | backtest:run_backtest:215 -   加载: 100/800 (100 有效)
+2026-03-27 10:48:22.229 | INFO     | backtest:run_backtest:215 -   加载: 200/800 (200 有效)
+2026-03-27 10:49:26.892 | INFO     | backtest:run_backtest:215 -   加载: 300/800 (300 有效)
+2026-03-27 10:50:21.112 | INFO     | backtest:run_backtest:215 -   加载: 400/800 (400 有效)
+2026-03-27 10:51:22.161 | INFO     | backtest:run_backtest:215 -   加载: 500/800 (500 有效)
+2026-03-27 10:52:18.231 | INFO     | backtest:run_backtest:215 -   加载: 600/800 (600 有效)
+2026-03-27 10:53:12.411 | INFO     | backtest:run_backtest:215 -   加载: 700/800 (700 有效)
+2026-03-27 10:54:09.785 | INFO     | backtest:run_backtest:215 -   加载: 800/800 (800 有效)
+2026-03-27 10:54:09.839 | INFO     | backtest:run_backtest:219 - 加载完成: 800 只有效
+2026-03-27 10:56:24.995 | INFO     | backtest:run_backtest:155 - 回测 v3, 20 交易日
+2026-03-27 11:30:18.372 | INFO     | backtest:run_backtest:170 - 回测 v3, 20260102 ~ 20260131
+2026-03-27 11:47:04.709 | INFO     | backtest:run_backtest:170 - 回测 v3, 20260102 ~ 20260131
+2026-03-27 11:56:18.651 | INFO     | backtest:run_backtest:170 - 回测 v3, 最近 20 个交易日
+2026-03-27 14:07:37.731 | INFO     | backtest:run_backtest:170 - 回测 v3, 20260102 ~ 20260131
+2026-03-27 14:15:58.321 | INFO     | backtest:run_backtest:170 - 回测 v3, 最近 20 个交易日
+2026-03-27 14:41:59.086 | INFO     | backtest:run_backtest:171 - 回测 v3, 20260102 ~ 20260131
+2026-03-27 14:49:39.760 | INFO     | backtest:run_backtest:171 - 回测 v3, 最近 20 个交易日
+2026-03-27 14:59:13.956 | INFO     | backtest:run_backtest:171 - 回测 v3, 20250102 ~ 20251231
+2026-03-27 15:08:05.570 | INFO     | backtest:run_backtest:171 - 回测 v3, 20250102 ~ 20251231
+2026-03-27 15:08:31.899 | INFO     | backtest:run_backtest:171 - 回测 v3, 20250102 ~ 20251231

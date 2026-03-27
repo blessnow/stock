@@ -1,0 +1,162 @@
+2026-03-26 19:21:43.433 | INFO     | strategy:select_stock:138 - ============================================================
+2026-03-26 19:21:43.434 | INFO     | strategy:select_stock:139 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:21:46.999 | ERROR    | data_fetcher:get_realtime_quotes:47 - 获取实时行情失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:21:47.001 | ERROR    | strategy:select_stock:144 - 无法获取行情数据
+2026-03-26 19:22:06.045 | INFO     | strategy:select_stock:138 - ============================================================
+2026-03-26 19:22:06.045 | INFO     | strategy:select_stock:139 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:22:06.165 | WARNING  | data_fetcher:_retry:21 - 请求失败(1/3), 2s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:22:12.485 | WARNING  | data_fetcher:_retry:21 - 请求失败(2/3), 2s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:22:14.612 | ERROR    | data_fetcher:get_realtime_quotes:63 - 获取实时行情失败: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:22:14.613 | ERROR    | strategy:select_stock:144 - 无法获取行情数据
+2026-03-26 19:24:53.273 | INFO     | strategy:select_stock:184 - ============================================================
+2026-03-26 19:24:53.273 | INFO     | strategy:select_stock:185 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:25:17.452 | INFO     | data_fetcher:get_realtime_quotes:63 - [新浪源] 获取 5492 只股票行情
+2026-03-26 19:25:17.452 | INFO     | strategy:select_stock:191 - 全市场共 5492 只股票
+2026-03-26 19:25:17.666 | INFO     | strategy:select_stock:200 - 当日涨停股数量: 39
+2026-03-26 19:25:17.668 | INFO     | strategy:select_stock:204 - 初步筛选后候选: 63 只
+2026-03-26 19:25:17.668 | INFO     | strategy:select_stock:218 - 补充候选股量比数据...
+2026-03-26 19:25:18.998 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:22.161 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:25.440 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:28.594 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:32.237 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:35.388 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:38.655 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:41.804 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:45.118 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:48.346 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:51.643 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:55.077 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:25:58.414 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:01.568 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:05.889 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:09.388 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:17.071 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:20.226 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:23.473 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:26.609 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:29.835 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:32.980 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:36.361 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:39.478 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:42.713 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:45.843 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:49.095 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:52.208 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:55.451 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:26:58.601 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:01.855 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:05.004 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:08.333 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:11.479 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:14.764 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:17.943 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:21.261 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:24.435 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:27.754 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:30.929 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:34.254 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:37.413 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:40.600 | INFO     | strategy:select_stock:248 - 对 Top-15 计算技术面与资金流向...
+2026-03-26 19:27:40.760 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:43.913 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:47.554 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:50.719 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:54.400 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:27:57.572 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:01.838 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:04.995 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:08.848 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:11.990 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:15.585 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:18.743 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:22.716 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:25.864 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:30.023 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:33.189 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:36.837 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:40.271 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:44.140 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:47.293 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:52.231 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:55.403 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:28:58.945 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:29:02.142 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:29:05.702 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:29:08.855 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:29:12.394 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:29:15.550 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:29:19.113 | WARNING  | data_fetcher:_retry:23 - 请求失败(1/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:29:22.276 | WARNING  | data_fetcher:_retry:23 - 请求失败(2/3), 3s后重试: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-03-26 19:29:25.711 | INFO     | strategy:select_stock:261 - Top-5 候选:
+2026-03-26 19:29:25.712 | INFO     | strategy:select_stock:263 -   #1 600935 华塑股份  涨幅=7.09%  评分=69.5  [近涨停=71 量比=49 换手=60 板块=100 市值=60 技术=50 资金=100]
+2026-03-26 19:29:25.712 | INFO     | strategy:select_stock:263 -   #2 603115 海星股份  涨幅=8.67%  评分=69.2  [近涨停=87 量比=20 换手=60 板块=100 市值=60 技术=50 资金=100]
+2026-03-26 19:29:25.712 | INFO     | strategy:select_stock:263 -   #3 000973 佛塑科技  涨幅=8.40%  评分=68.5  [近涨停=84 量比=20 换手=60 板块=100 市值=60 技术=50 资金=100]
+2026-03-26 19:29:25.713 | INFO     | strategy:select_stock:263 -   #4 600780 通宝能源  涨幅=9.77%  评分=68.2  [近涨停=98 量比=49 换手=60 板块=100 市值=60 技术=50 资金=20]
+2026-03-26 19:29:25.713 | INFO     | strategy:select_stock:263 -   #5 600257 大湖股份  涨幅=7.54%  评分=66.4  [近涨停=75 量比=20 换手=60 板块=100 市值=60 技术=50 资金=100]
+2026-03-26 19:29:25.713 | INFO     | strategy:select_stock:283 - 选中: 600935 华塑股份  价格=3.02  评分=69.5
+2026-03-26 19:29:32.064 | INFO     | strategy:select_stock:133 - ============================================================
+2026-03-26 19:29:32.065 | INFO     | strategy:select_stock:134 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:30:04.662 | WARNING  | data_fetcher:_retry:25 - 请求失败(1/3), 2s后重试: Can not decode value starting with character '<'
+2026-03-26 19:30:25.568 | WARNING  | data_fetcher:_retry:25 - 请求失败(2/3), 2s后重试: Can not decode value starting with character '<'
+2026-03-26 19:30:27.656 | ERROR    | data_fetcher:get_realtime_quotes:75 - 获取实时行情失败: Can not decode value starting with character '<'
+2026-03-26 19:30:27.657 | ERROR    | strategy:select_stock:138 - 无法获取行情数据
+2026-03-26 19:32:39.130 | INFO     | strategy:select_stock:138 - ============================================================
+2026-03-26 19:32:39.130 | INFO     | strategy:select_stock:139 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:32:39.219 | WARNING  | data_fetcher:_retry:30 - 请求失败(1/3), 3s后重试: Can not decode value starting with character '<'
+2026-03-26 19:32:42.289 | WARNING  | data_fetcher:_retry:30 - 请求失败(2/3), 3s后重试: Can not decode value starting with character '<'
+2026-03-26 19:32:45.370 | ERROR    | data_fetcher:get_realtime_quotes:79 - 获取实时行情失败: Can not decode value starting with character '<'
+2026-03-26 19:32:45.371 | ERROR    | strategy:select_stock:144 - 无法获取行情数据
+2026-03-26 19:34:28.446 | INFO     | strategy:select_stock:138 - ============================================================
+2026-03-26 19:34:28.446 | INFO     | strategy:select_stock:139 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:34:29.852 | INFO     | data_fetcher:get_realtime_quotes:129 - [新浪排行榜] 获取 160 只股票(按涨幅降序)
+2026-03-26 19:34:29.853 | INFO     | strategy:select_stock:146 - 全市场共 160 只股票
+2026-03-26 19:34:29.855 | INFO     | strategy:select_stock:150 - 当日涨停/疑似涨停: 46 只
+2026-03-26 19:34:29.859 | INFO     | strategy:select_stock:154 - 初步筛选后候选(涨幅5.0-9.8%): 63 只
+2026-03-26 19:34:29.859 | INFO     | strategy:select_stock:168 - 为 30 只候选获取历史数据并评分...
+2026-03-26 19:34:53.639 | INFO     | strategy:select_stock:138 - ============================================================
+2026-03-26 19:34:53.640 | INFO     | strategy:select_stock:139 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:34:53.693 | ERROR    | data_fetcher:get_realtime_quotes:122 - 无法从新浪排行榜获取数据
+2026-03-26 19:34:53.693 | ERROR    | strategy:select_stock:144 - 无法获取行情数据
+2026-03-26 19:36:48.692 | INFO     | strategy:select_stock:138 - ============================================================
+2026-03-26 19:36:48.692 | INFO     | strategy:select_stock:139 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:36:58.750 | INFO     | data_fetcher:_get_all_codes:70 - [akshare] 获取并缓存 5493 只股票代码
+2026-03-26 19:37:01.866 | INFO     | data_fetcher:get_realtime_quotes:148 - [hq.sinajs.cn] 获取 5188 只股票实时行情
+2026-03-26 19:37:01.869 | INFO     | strategy:select_stock:146 - 全市场共 5188 只股票
+2026-03-26 19:37:01.870 | INFO     | strategy:select_stock:150 - 当日涨停/疑似涨停: 45 只
+2026-03-26 19:37:01.873 | INFO     | strategy:select_stock:154 - 初步筛选后候选(涨幅5.0-9.8%): 60 只
+2026-03-26 19:37:01.873 | INFO     | strategy:select_stock:168 - 为 30 只候选获取历史数据并评分...
+2026-03-26 19:37:14.590 | INFO     | strategy:select_stock:198 -   进度: 10/30
+2026-03-26 19:37:26.831 | INFO     | strategy:select_stock:198 -   进度: 20/30
+2026-03-26 19:37:38.584 | INFO     | strategy:select_stock:198 -   进度: 30/30
+2026-03-26 19:37:38.637 | INFO     | strategy:select_stock:204 - ──────────────────────────────────────────────────
+2026-03-26 19:37:38.637 | INFO     | strategy:select_stock:205 - Top-5 候选:
+2026-03-26 19:37:38.637 | INFO     | strategy:select_stock:207 -   #1 600780 通宝能源  涨幅=9.77%  评分=90.2  [接近=98 量比=73 换手=98 板块=100 市值=100 技术=100]
+2026-03-26 19:37:38.637 | INFO     | strategy:select_stock:207 -   #2 603115 海星股份  涨幅=8.67%  评分=84.1  [接近=87 量比=49 换手=100 板块=100 市值=100 技术=100]
+2026-03-26 19:37:38.637 | INFO     | strategy:select_stock:207 -   #3 000659 珠海中富  涨幅=8.15%  评分=79.6  [接近=82 量比=61 换手=100 板块=100 市值=100 技术=67]
+2026-03-26 19:37:38.637 | INFO     | strategy:select_stock:207 -   #4 000973 佛塑科技  涨幅=8.40%  评分=79.0  [接近=84 量比=20 换手=100 板块=100 市值=100 技术=100]
+2026-03-26 19:37:38.637 | INFO     | strategy:select_stock:207 -   #5 002219 新里程  涨幅=7.30%  评分=76.9  [接近=73 量比=84 换手=100 板块=100 市值=100 技术=40]
+2026-03-26 19:37:38.638 | INFO     | strategy:select_stock:226 - 选中: 600780 通宝能源  价格=8.43  评分=90.2
+2026-03-26 19:37:45.031 | INFO     | trader:do_buy:13 - 🕐 14:40 开始选股买入流程
+2026-03-26 19:37:45.032 | INFO     | strategy:select_stock:138 - ============================================================
+2026-03-26 19:37:45.032 | INFO     | strategy:select_stock:139 - 开始选股流程 (14:40 涨停预判)
+2026-03-26 19:37:45.035 | INFO     | data_fetcher:_get_all_codes:60 - [本地缓存] 加载 5493 只股票代码
+2026-03-26 19:37:48.255 | INFO     | data_fetcher:get_realtime_quotes:148 - [hq.sinajs.cn] 获取 5188 只股票实时行情
+2026-03-26 19:37:48.258 | INFO     | strategy:select_stock:146 - 全市场共 5188 只股票
+2026-03-26 19:37:48.259 | INFO     | strategy:select_stock:150 - 当日涨停/疑似涨停: 45 只
+2026-03-26 19:37:48.261 | INFO     | strategy:select_stock:154 - 初步筛选后候选(涨幅5.0-9.8%): 60 只
+2026-03-26 19:37:48.261 | INFO     | strategy:select_stock:168 - 为 30 只候选获取历史数据并评分...
+2026-03-26 19:37:57.994 | INFO     | strategy:select_stock:198 -   进度: 10/30
+2026-03-26 19:38:08.244 | INFO     | strategy:select_stock:198 -   进度: 20/30
+2026-03-26 19:38:16.675 | INFO     | strategy:select_stock:198 -   进度: 30/30
+2026-03-26 19:38:16.736 | INFO     | strategy:select_stock:204 - ──────────────────────────────────────────────────
+2026-03-26 19:38:16.737 | INFO     | strategy:select_stock:205 - Top-5 候选:
+2026-03-26 19:38:16.737 | INFO     | strategy:select_stock:207 -   #1 600780 通宝能源  涨幅=9.77%  评分=90.2  [接近=98 量比=73 换手=98 板块=100 市值=100 技术=100]
+2026-03-26 19:38:16.737 | INFO     | strategy:select_stock:207 -   #2 603115 海星股份  涨幅=8.67%  评分=84.1  [接近=87 量比=49 换手=100 板块=100 市值=100 技术=100]
+2026-03-26 19:38:16.737 | INFO     | strategy:select_stock:207 -   #3 000659 珠海中富  涨幅=8.15%  评分=79.6  [接近=82 量比=61 换手=100 板块=100 市值=100 技术=67]
+2026-03-26 19:38:16.737 | INFO     | strategy:select_stock:207 -   #4 000973 佛塑科技  涨幅=8.40%  评分=79.0  [接近=84 量比=20 换手=100 板块=100 市值=100 技术=100]
+2026-03-26 19:38:16.737 | INFO     | strategy:select_stock:207 -   #5 002219 新里程  涨幅=7.30%  评分=76.9  [接近=73 量比=84 换手=100 板块=100 市值=100 技术=40]
+2026-03-26 19:38:16.737 | INFO     | strategy:select_stock:226 - 选中: 600780 通宝能源  价格=8.43  评分=90.2
+2026-03-26 19:38:16.743 | INFO     | portfolio:save_trade_log:37 - 交易记录已保存 -> /Users/yanghaijuan/Documents/projects/stock/trade_log.csv
+2026-03-26 19:38:16.743 | INFO     | portfolio:record_buy:58 - 📝 买入记录: 600780 通宝能源 @ 8.43
+2026-03-26 19:38:16.743 | INFO     | trader:do_buy:30 - ✅ 买入完成: 600780 通宝能源 @ 8.43
